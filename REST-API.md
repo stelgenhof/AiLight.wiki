@@ -41,8 +41,8 @@ You can make a request from any app, though how you do that may depend on if you
 {
   "app_name": "AiLight",
   "app_version": "1.0.0",
-  "build_date": "Apr 07 2019",
-  "build_time": "15:02:58",
+  "build_date": "Jul 17 2021",
+  "build_time": "13:14:58",
   "memory": 1048576,
   "free_heap": 29032,
   "cpu_frequency": 80,
