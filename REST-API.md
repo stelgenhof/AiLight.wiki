@@ -40,7 +40,7 @@ You can make a request from any app, though how you do that may depend on if you
 ```JSON
 {
   "app_name": "AiLight",
-  "app_version": "0.6.0",
+  "app_version": "1.0.0",
   "build_date": "Apr 07 2019",
   "build_time": "15:02:58",
   "memory": 1048576,
